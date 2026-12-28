@@ -6,7 +6,7 @@
     <title>Unity Web Player | Dungeon Dive: One More Fever</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-  </head>
+  <style>/*DD focus*/canvas:focus{outline:none}</style></head>
   <body>
     <div id="unity-container" class="unity-desktop">
       <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
@@ -52,13 +52,13 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/plain.loader.js?v=4aa9ca5dd5";
+      var loaderUrl = buildUrl + "/plain.loader.js?v=b42ba9aab5";
       var config = {
         arguments: [],
         cacheControl: function () { return "immutable"; },
-        dataUrl: buildUrl + "/plain.data.unityweb?v=4aa9ca5dd5",
-        frameworkUrl: buildUrl + "/plain.framework.js.unityweb?v=4aa9ca5dd5",
-        codeUrl: buildUrl + "/plain.wasm.unityweb?v=4aa9ca5dd5",
+        dataUrl: buildUrl + "/plain.data.unityweb?v=b42ba9aab5",
+        frameworkUrl: buildUrl + "/plain.framework.js.unityweb?v=b42ba9aab5",
+        codeUrl: buildUrl + "/plain.wasm.unityweb?v=b42ba9aab5",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DopamineDungeon",
         productName: "Dungeon Dive: One More Fever",
